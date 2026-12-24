@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.db
+node_modules/
+/static/app.js
+.DS_Store
